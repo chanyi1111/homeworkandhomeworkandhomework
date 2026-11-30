@@ -16,7 +16,7 @@ npx tsx main.ts
 ## 실행 결과
 ```
 === 동일한 인스턴스인지 확인 ===
-![alt text](image.png)
+![실행 결과](images/image.png)
 ```
 
 생성자를 `private`으로 막았기 때문에 `new Singleton()`을 직접 쓰면 컴파일 오류가 납니다.
