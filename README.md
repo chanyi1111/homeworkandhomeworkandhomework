@@ -2,7 +2,7 @@
 
 ## 선택한 언어와 실행 환경
 - 언어: TypeScript
-- 버전: Node.js v22, TypeScript 컴파일러 tsc 7.0, 실행 도구 tsx 4.x
+- 버전: Node.js v24.22.0, TypeScript 컴파일러 tsc 7.0, 실행 도구 tsx 4.x
 
 ## 파일 구성
 - `singleton.ts` : Singleton 클래스 구현
@@ -16,13 +16,7 @@ npx tsx main.ts
 ## 실행 결과
 ```
 === 동일한 인스턴스인지 확인 ===
-a === b: true
-
-=== 상태가 공유되는지 확인 ===
-변경 전  a.counter = 0, b.counter = 0
-a에서 counter를 2번 증가시키고, setting을 바꿈
-변경 후  b.counter = 2
-변경 후  b.setting = 변경된 설정
+![alt text](image.png)
 ```
 
 생성자를 `private`으로 막았기 때문에 `new Singleton()`을 직접 쓰면 컴파일 오류가 납니다.
